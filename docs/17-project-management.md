@@ -10,7 +10,7 @@
 
 Інструмент: **GitHub Projects** (вкладка *Projects* у профілі → *New project* → шаблон *Board*). Плюс у тому, що дошка в тому самому місці, що й код, і задачі можна зв'язати з Issues і Pull Requests.
 
-Посилання на дошку: **[вставити посилання на GitHub Project]**
+Посилання на дошку: **https://github.com/users/vladyslavsydun/projects/2**
 
 Колонки дошки:
 
