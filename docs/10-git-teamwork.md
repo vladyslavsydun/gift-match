@@ -51,7 +51,7 @@ git push -u origin feature/footer-version
   > Що зроблено: у футері тепер написано «GiftMatch v1.1.1», щоб на демонстрації було видно версію.
   > Як перевірити: `npm run dev`, прокрутити сторінку вниз.
 
-Посилання на PR: **[вставити посилання на Pull Request]**
+Посилання на PR: **https://github.com/vladyslavsydun/gift-match/pull/1**
 
 ### 4. Code review
 
